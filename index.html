@@ -1,245 +1,720 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-	<meta charset="UTF-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<title>Guitar</title>
-	<link rel="stylesheet" href="css/styles.css" />
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ChordHaus — a premium guitar destination. Discover acoustic, electric, classical, and bass guitars crafted for players who feel the music." />
+  <title>ChordHaus | Feel the Music</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
-
 <body>
-	<nav class="navbar container">
-		<a href="index.html" class="logo">
-			<img src="images/guitar.png" width="35px" alt="" />
-		</a>
-		<ul>
-			<li>
-				<a href="#home" class="active">Home</a>
-			</li>
-			<li>
-				<a href="#shop">Shop</a>
-			</li>
-			<li>
-				<a href="#about">About</a>
-			</li>
-			<li>
-				<a href="#service">Service</a>
-			</li>
-			<li>
-				<a href="#contact">Contact</a>
-			</li>
-		</ul>
-	</nav>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a href="#home" class="brand" aria-label="ChordHaus home">
+        <span class="brand-mark" aria-hidden="true">
+          <i class="fa-solid fa-guitar"></i>
+        </span>
+        <span class="brand-name">Chord<span class="accent">Haus</span></span>
+      </a>
 
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span>
+      </button>
 
-	<section class="intro-section container" id="home">
-		<div class="intro-section-info">
-			<h1>A Timeless Instrument of Expression and Melody</h1>
-			<p>
-				The guitar is a musical instrument that has captivated <br />
-				musicians and audiences alike for centuries.
-			</p>
-		</div>
-	</section>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#explore">Explore</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-small nav-cta" href="#explore">Shop Collection</a>
+      </div>
+    </nav>
+  </header>
 
-	<section class="shop-section container" id="shop">
-		<h1 class="separator">
-			<span>Shop by Category</span>
-		</h1>
-		<div class="row category-list">
-			<div class="col">
-				<h1>GUITARS</h1>
-				<div class="img-wrap">
-					<img src="images/string.jpg" alt="Shop images">
-				</div>
-			</div>
-			<div class="col">
-				<h1>BASS GUITARS</h1>
-				<div class="img-wrap">
-					<img src="images/bass.jpg" alt="Shop images">
-				</div>
-			</div>
-			<div class="col">
-				<h1>RECORDING EQUIPMENT</h1>
-				<div class="img-wrap">
-					<img src="images/recording.jpg" alt="Shop images">
-				</div>
-			</div>
-			<div class="col">
-				<h1>ACCESSORIES</h1>
-				<div class="img-wrap">
-					<img src="images/accessories.jpg" alt="Shop images">
-				</div>
-			</div>
-			<div class="col">
-				<h1>DJ& KARAOKE</h1>
-				<div class="img-wrap">
-					<img src="images/dj.jpg" alt="Shop images">
-				</div>
-			</div>
-			<div class="col">
-				<h1>PAINOS</h1>
-				<div class="img-wrap">
-					<img src="images/paino.jpg" alt="Shop images">
-				</div>
-			</div>
-			<div class="col">
-				<h1>DRUMS</h1>
-				<div class="img-wrap">
-					<img src="images/drum.jpg" alt="Shop images">
-				</div>
-			</div>
-			<div class="col">
-				<h1>VIOLINS</h1>
-				<div class="img-wrap">
-					<img src="images/violin.jpg" alt="Shop images">
-				</div>
-			</div>
-		</div>
-		<a href="#" class="view-button">View All Categories</a>
-	</section>
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1800&q=80" alt="" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+        <div class="hero-glow"></div>
+      </div>
 
-	<section class="about-section container" id="about">
-		<h1 class="separator">
-			<span>About</span>
-		</h1>
-		<div class="row">
-			<div class="col">
-				<h1>Guitar & PAINO</h1>
-				<p>
-					The guitar is a stringed musical instrument that typically has six
-					strings. <br />
-					It is played by plucking or strumming the strings with the fingers
-					or a pick. <br />
-					whereas The piano is a keyboard instrument that produces sound by
-					striking strings with hammers. <br />
-					It is one of the most popular and widely recognized
-					instruments.Both the guitar and piano <br />
-					offer unique musical experiences and have contributed to countless
-					musical compositions <br />
-					and performances throughout history. Learning to play either
-					instrument can be rewarding <br />
-					and open up a world of musical possibilities.
-				</p>
-			</div>
-			<div class="col">
-				<div class="img-wrap">
-					<img src="images/gandp.jpg" alt="" />
-				</div>
-			</div>
-		</div>
-		</div>
-	</section>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line"></span>
+            The Premium Guitar House
+          </p>
+          <h1 class="hero-title">
+            Feel the Music.
+            <span class="hero-title-accent">Play Your Passion.</span>
+          </h1>
+          <p class="hero-lead">
+            Discover instruments built to inspire. From warm acoustic tones to
+            electrifying riffs, ChordHaus brings you guitars that sound as
+            beautiful as they look.
+          </p>
+          <div class="hero-actions">
+            <a href="#explore" class="btn btn-primary">
+              <span>Explore Guitars</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#about" class="btn btn-outline">
+              <span>Learn More</span>
+            </a>
+          </div>
 
-	<section class="service-section container" id="service">
-		<h1 class="separator">
-			<span>Service</span>
-		</h1>
-		<div class="tab-menu">
-			<ul>
-				<li><a href="#tab1">Guitar Setup and Maintenance</a></li>
-				<li><a href="#tab2">Electronics Repair and Upgrades</a></li>
-				<li><a href="#tab3">Fretwork and Refretting</a></li>
-				<li><a href="#tab4">Customizations and Modifications</a></li>
-				<li><a href="#tab5">Restoration and Vintage Guitar Services</a></li>
-				<li><a href="#tab6">Guitar Lessons and Consultation</a></li>
-			</ul>
-			<div class="tab-content">
-				<div id="tab1" class="content"> Our expert technicians will carefully assess your instrument and perform
-					a
-					meticulous setup, including adjusting the action, intonation, and truss rod, ensuring optimal
-					playability and
-					tone. We also provide routine maintenance services such as cleaning, restringing, and lubrication to
-					keep your
-					guitar in excellent condition.</div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num">120<span class="accent">+</span></span>
+              <span class="stat-label">Curated Guitars</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-num">4.9<span class="accent">★</span></span>
+              <span class="stat-label">Player Rating</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-num">100<span class="accent">%</span></span>
+              <span class="stat-label">Quality Tone</span>
+            </div>
+          </div>
+        </div>
 
-				<div id="tab2" class="content"> If you're experiencing issues with your guitar's electronics or want to
-					upgrade
-					your pickups, pots, or switches, our technicians have the knowledge and expertise to diagnose and
-					fix the
-					problem. We can also install new electronics, helping you achieve the desired tone and versatility.
-				</div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-image">
+              <img src="images/gui.jpg" alt="Premium electric guitar close-up on a dark background" />
+            </div>
+            <div class="hero-card-badge">
+              <span class="badge-dot"></span>
+              Handpicked Collection
+            </div>
+            <div class="hero-card-note">
+              <p class="note-title">Signature Tone</p>
+              <p class="note-text">Crafted for every stage.</p>
+            </div>
+          </div>
+        </div>
+      </div>
 
-				<div id="tab3" class="content"> Over time, frets can wear down or become uneven, leading to buzzing or
-					intonation problems. Our skilled technicians can perform fret leveling, crowning, and even complete
-					refretting
-					to restore your guitar's playability and ensure accurate intonation across the entire fretboard.
-				</div>
+      <a class="scroll-hint" href="#featured" aria-label="Scroll to featured section">
+        <span class="scroll-line"></span>
+        <span>Scroll</span>
+      </a>
+    </section>
 
-				<div id="tab4" class="content">Personalize your guitar and make it truly your own with our customization
-					and
-					modification services. Whether you want to add a tremolo system, install locking tuners, replace the
-					nut, or
-					customize the aesthetics with a new finish or pickguard, our experts will work closely with you to
-					bring your
-					vision to life.</div>
+    <!-- Featured -->
+    <section class="featured section" id="featured">
+      <div class="container featured-inner">
+        <div class="featured-media reveal">
+          <div class="featured-media-frame">
+            <img src="https://images.unsplash.com/photo-1525201548942-d8732f6617a0?auto=format&fit=crop&w=1200&q=80" alt="Acoustic guitar being played in warm light" class="featured-img" />
+          </div>
+          <div class="featured-float">
+            <p class="featured-float-label">Featured Pick</p>
+            <p class="featured-float-name">The Heritage Acoustic</p>
+          </div>
+        </div>
+        <div class="featured-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Signature Selection</p>
+          <h2 class="section-title">Crafted for the <span class="accent">sound you feel.</span></h2>
+          <p class="section-lead">
+            Every guitar in our collection is chosen for its voice, build, and
+            character. Whether you're writing your first song or headlining a
+            show, find the instrument that speaks your language.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <span class="feature-icon"><i class="fa-solid fa-music" aria-hidden="true"></i></span>
+              <div>
+                <strong>Rich, authentic tone</strong>
+                <p>Instruments selected for clarity, warmth, and presence.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon"><i class="fa-solid fa-gem" aria-hidden="true"></i></span>
+              <div>
+                <strong>Premium craftsmanship</strong>
+                <p>Built with detail, balance, and lasting quality in mind.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon"><i class="fa-solid fa-sliders" aria-hidden="true"></i></span>
+              <div>
+                <strong>Made for every style</strong>
+                <p>From acoustic soul to electric edge — your sound, your way.</p>
+              </div>
+            </li>
+          </ul>
+          <a href="#explore" class="text-link">
+            <span>Browse the collection</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
 
-				<div id="tab5" class="content"> If you have a cherished vintage guitar or a valuable instrument in need
-					of
-					restoration, our team has the experience and expertise to handle delicate repairs and restorations.
-					From
-					repairing cracked bodies and necks to refinishing and preserving original components, we'll ensure
-					your
-					vintage guitar retains its authenticity and plays beautifully.
-				</div>
+    <!-- Collection / Explore -->
+    <section class="collection section section-dark" id="explore">
+      <div class="container">
+        <div class="section-heading section-heading-row reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>The Collection</p>
+            <h2 class="section-title">Find your <span class="accent">perfect guitar.</span></h2>
+            <p class="section-lead">Explore our curated range of instruments, each with its own voice and personality.</p>
+          </div>
+          <div class="heading-aside">
+            <p class="collection-count"><span id="results-count">8</span> instruments</p>
+          </div>
+        </div>
 
-				<div id="tab6" class="content">In addition to our repair and maintenance services, we also offer guitar
-					lessons
-					for players of all skill levels. Our experienced instructors will tailor the lessons to your goals,
-					whether
-					you're a beginner looking to learn the basics or an advanced player aiming to refine your technique.
-					We also
-					provide consultation services to help you choose the perfect guitar, gear, or accessories based on
-					your
-					preferences and playing style.</div>
-			</div>
-		</div>
-	</section>
+        <div class="collection-toolbar reveal">
+          <div class="filters" role="group" aria-label="Filter by category">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="acoustic">Acoustic</button>
+            <button class="filter-btn" data-filter="electric">Electric</button>
+            <button class="filter-btn" data-filter="classical">Classical</button>
+            <button class="filter-btn" data-filter="bass">Bass</button>
+          </div>
+          <div class="toolbar-controls">
+            <label class="search-field" for="search-input">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input type="text" id="search-input" placeholder="Search guitars..." autocomplete="off" />
+            </label>
+            <label class="sort-field" for="sort-select">
+              <span class="sr-only">Sort guitars</span>
+              <select id="sort-select">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+            </label>
+          </div>
+        </div>
 
-	<footer class="footer" id="contact">
-		<div class="container">
-			<div class="row">
-				<div class="col">
-					<h4>Company</h4>
-					<ul class="footer-list">
-						<li><a href="#">about us</a></li>
-						<li><a href="">our services</a></li>
-						<li><a href="">privacypolicy</a></li>
-						<li><a href="">affiliate program</a></li>
-					</ul>
-				</div>
-				<div class="col">
-					<h4>Get help</h4>
-					<ul class="footer-list">
-						<li><a href="#">FAQ</a></li>
-						<li><a href="#">shipping</a></li>
-						<li><a href="#">returns</a></li>
-						<li><a href="#">order status</a></li>
-						<li><a href="#">payment options</a></li>
-					</ul>
-				</div>
-				<div class="col">
-					<h4>Online shop</h4>
-					<ul class="footer-list">
-						<li><a href="#">paino</a></li>
-						<li><a href="#">guitar</a></li>
-						<li><a href="#">violin</a></li>
-						<li><a href="#">drum</a></li>
-					</ul>
-				</div>
-				<div class="col">
-					<h4>Follow us</h4>
-					<div class="social-links">
-						<a href="#"><i class="fab fa-facebook-f"></i></a>
-						<a href="#"><i class="fab fa-twitter"></i></a>
-						<a href="#"><i class="fab fa-instagram"></i></a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</footer>
+        <div class="guitar-grid" id="guitar-grid">
+          <!-- Card 1 -->
+          <article class="guitar-card" data-category="acoustic" data-name="Aurum Acoustic" data-price="799" data-featured="1">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1525201548942-d8732f6617a0?auto=format&fit=crop&w=900&q=80" alt="Aurum Acoustic guitar in warm lighting" loading="lazy" />
+              <div class="card-media-top">
+                <span class="card-tag">Acoustic</span>
+                <button class="icon-btn wishlist-btn" aria-label="Save Aurum Acoustic" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <div class="card-media-overlay">
+                <button class="btn btn-primary btn-small view-details-btn"
+                  data-id="aurum"
+                  data-name="Aurum Acoustic"
+                  data-category="Acoustic"
+                  data-price="799"
+                  data-image="https://images.unsplash.com/photo-1525201548942-d8732f6617a0?auto=format&fit=crop&w=1400&q=80"
+                  data-gallery="https://images.unsplash.com/photo-1525201548942-d8732f6617a0?auto=format&fit=crop&w=1400&q=80|images/string.jpg|images/gandp.jpg"
+                  data-description="A warm, resonant acoustic built for soulful strumming and intimate fingerstyle. The Aurum Acoustic delivers a rich, balanced voice that shines on stage and at home."
+                  data-specs="Body: Solid Spruce Top|Neck: Mahogany|Fretboard: Rosewood|Strings: 6 Steel|Finish: Natural Satin"
+                  data-availability="In Stock">View Details</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <p class="card-category">Acoustic</p>
+                <p class="card-price">$799</p>
+              </div>
+              <h3 class="card-title">Aurum Acoustic</h3>
+              <p class="card-desc">Warm, resonant tone with a timeless natural finish.</p>
+              <button class="card-view-link" type="button">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="guitar-card" data-category="electric" data-name="Volt Standard" data-price="1099" data-featured="2">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?auto=format&fit=crop&w=900&q=80" alt="Volt Standard electric guitar" loading="lazy" />
+              <div class="card-media-top">
+                <span class="card-tag">Electric</span>
+                <button class="icon-btn wishlist-btn" aria-label="Save Volt Standard" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <div class="card-media-overlay">
+                <button class="btn btn-primary btn-small view-details-btn"
+                  data-id="volt"
+                  data-name="Volt Standard"
+                  data-category="Electric"
+                  data-price="1099"
+                  data-image="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?auto=format&fit=crop&w=1400&q=80"
+                  data-gallery="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?auto=format&fit=crop&w=1400&q=80|images/gui.jpg|https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1400&q=80"
+                  data-description="Bold, articulate, and built to cut through the mix. The Volt Standard pairs classic electric character with modern playability for players who love to lead."
+                  data-specs="Body: Alder|Neck: Maple|Pickups: Dual Humbucker|Bridge: Fixed|Finish: Obsidian Black"
+                  data-availability="In Stock">View Details</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <p class="card-category">Electric</p>
+                <p class="card-price">$1,099</p>
+              </div>
+              <h3 class="card-title">Volt Standard</h3>
+              <p class="card-desc">Sharp attack and powerful presence for the modern player.</p>
+              <button class="card-view-link" type="button">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="guitar-card" data-category="classical" data-name="Noir Classical" data-price="649" data-featured="3">
+            <div class="card-media">
+              <img src="images/string.jpg" alt="Noir Classical guitar with nylon strings" loading="lazy" />
+              <div class="card-media-top">
+                <span class="card-tag">Classical</span>
+                <button class="icon-btn wishlist-btn" aria-label="Save Noir Classical" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <div class="card-media-overlay">
+                <button class="btn btn-primary btn-small view-details-btn"
+                  data-id="noir"
+                  data-name="Noir Classical"
+                  data-category="Classical"
+                  data-price="649"
+                  data-image="images/string.jpg"
+                  data-gallery="images/string.jpg|images/gandp.jpg|https://images.unsplash.com/photo-1525201548942-d8732f6617a0?auto=format&fit=crop&w=1400&q=80"
+                  data-description="Smooth nylon tones and elegant craftsmanship for expressive, nuanced playing. The Noir Classical is made for players who value warmth and control."
+                  data-specs="Body: Cedar Top|Neck: Nato|Fretboard: Walnut|Strings: 6 Nylon|Finish: Amber Gloss"
+                  data-availability="In Stock">View Details</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <p class="card-category">Classical</p>
+                <p class="card-price">$649</p>
+              </div>
+              <h3 class="card-title">Noir Classical</h3>
+              <p class="card-desc">Smooth nylon tones with elegant, expressive character.</p>
+              <button class="card-view-link" type="button">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="guitar-card" data-category="bass" data-name="LowEnd Bass" data-price="949" data-featured="4">
+            <div class="card-media">
+              <img src="images/bass.jpg" alt="LowEnd Bass guitar" loading="lazy" />
+              <div class="card-media-top">
+                <span class="card-tag">Bass</span>
+                <button class="icon-btn wishlist-btn" aria-label="Save LowEnd Bass" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <div class="card-media-overlay">
+                <button class="btn btn-primary btn-small view-details-btn"
+                  data-id="lowend"
+                  data-name="LowEnd Bass"
+                  data-category="Bass"
+                  data-price="949"
+                  data-image="images/bass.jpg"
+                  data-gallery="images/bass.jpg|images/gui.jpg|https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1400&q=80"
+                  data-description="Deep, punchy low-end with a sleek feel. The LowEnd Bass anchors every groove with confidence, clarity, and a stage-ready look."
+                  data-specs="Body: Basswood|Neck: Maple|Pickups: Split Single-Coil|Scale: 34 inch|Finish: Midnight Matte"
+                  data-availability="In Stock">View Details</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <p class="card-category">Bass</p>
+                <p class="card-price">$949</p>
+              </div>
+              <h3 class="card-title">LowEnd Bass</h3>
+              <p class="card-desc">Deep, punchy lows that lock in every groove.</p>
+              <button class="card-view-link" type="button">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="guitar-card" data-category="electric" data-name="Ember Studio" data-price="1299" data-featured="5">
+            <div class="card-media">
+              <img src="images/gui.jpg" alt="Ember Studio electric guitar close-up" loading="lazy" />
+              <div class="card-media-top">
+                <span class="card-tag">Electric</span>
+                <button class="icon-btn wishlist-btn" aria-label="Save Ember Studio" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <div class="card-media-overlay">
+                <button class="btn btn-primary btn-small view-details-btn"
+                  data-id="ember"
+                  data-name="Ember Studio"
+                  data-category="Electric"
+                  data-price="1299"
+                  data-image="images/gui.jpg"
+                  data-gallery="images/gui.jpg|https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?auto=format&fit=crop&w=1400&q=80|https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1400&q=80"
+                  data-description="A studio-ready electric with searing clarity and smooth sustain. The Ember Studio is built for players who want precision, power, and presence."
+                  data-specs="Body: Mahogany|Neck: Roasted Maple|Pickups: HSS Configuration|Bridge: Tremolo|Finish: Ember Burst"
+                  data-availability="Limited Stock">View Details</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <p class="card-category">Electric</p>
+                <p class="card-price">$1,299</p>
+              </div>
+              <h3 class="card-title">Ember Studio</h3>
+              <p class="card-desc">Searing clarity and smooth sustain, built for the spotlight.</p>
+              <button class="card-view-link" type="button">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="guitar-card" data-category="acoustic" data-name="Dusk Folk" data-price="699" data-featured="6">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=900&q=80" alt="Dusk Folk acoustic guitar" loading="lazy" />
+              <div class="card-media-top">
+                <span class="card-tag">Acoustic</span>
+                <button class="icon-btn wishlist-btn" aria-label="Save Dusk Folk" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <div class="card-media-overlay">
+                <button class="btn btn-primary btn-small view-details-btn"
+                  data-id="dusk"
+                  data-name="Dusk Folk"
+                  data-category="Acoustic"
+                  data-price="699"
+                  data-image="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1400&q=80"
+                  data-gallery="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1400&q=80|https://images.unsplash.com/photo-1525201548942-d8732f6617a0?auto=format&fit=crop&w=1400&q=80|images/string.jpg"
+                  data-description="A soulful folk acoustic with a warm midrange and easy playability. The Dusk Folk is the perfect companion for songwriting sessions and late-night melodies."
+                  data-specs="Body: Sitka Spruce|Neck: Mahogany|Fretboard: Laurel|Strings: 6 Steel|Finish: Dusk Brown"
+                  data-availability="In Stock">View Details</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <p class="card-category">Acoustic</p>
+                <p class="card-price">$699</p>
+              </div>
+              <h3 class="card-title">Dusk Folk</h3>
+              <p class="card-desc">A soulful companion for songwriting and late-night melodies.</p>
+              <button class="card-view-link" type="button">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 7 -->
+          <article class="guitar-card" data-category="classical" data-name="Aria Nylon" data-price="749" data-featured="7">
+            <div class="card-media">
+              <img src="images/gandp.jpg" alt="Aria Nylon classical guitar beside a piano" loading="lazy" />
+              <div class="card-media-top">
+                <span class="card-tag">Classical</span>
+                <button class="icon-btn wishlist-btn" aria-label="Save Aria Nylon" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <div class="card-media-overlay">
+                <button class="btn btn-primary btn-small view-details-btn"
+                  data-id="aria"
+                  data-name="Aria Nylon"
+                  data-category="Classical"
+                  data-price="749"
+                  data-image="images/gandp.jpg"
+                  data-gallery="images/gandp.jpg|images/string.jpg|https://images.unsplash.com/photo-1525201548942-d8732f6617a0?auto=format&fit=crop&w=1400&q=80"
+                  data-description="Balanced, mellow, and beautifully responsive. The Aria Nylon brings classical warmth with a refined feel that rewards every touch."
+                  data-specs="Body: Cedar & Mahogany|Neck: Mahogany|Fretboard: Rosewood|Strings: 6 Nylon|Finish: Natural Gloss"
+                  data-availability="In Stock">View Details</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <p class="card-category">Classical</p>
+                <p class="card-price">$749</p>
+              </div>
+              <h3 class="card-title">Aria Nylon</h3>
+              <p class="card-desc">Balanced, mellow, and beautifully responsive to every touch.</p>
+              <button class="card-view-link" type="button">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 8 -->
+          <article class="guitar-card" data-category="bass" data-name="Shadow Groove" data-price="1049" data-featured="8">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1550985616-10810253b84d?auto=format&fit=crop&w=900&q=80" alt="Shadow Groove bass guitar on stage" loading="lazy" />
+              <div class="card-media-top">
+                <span class="card-tag">Bass</span>
+                <button class="icon-btn wishlist-btn" aria-label="Save Shadow Groove" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+              </div>
+              <div class="card-media-overlay">
+                <button class="btn btn-primary btn-small view-details-btn"
+                  data-id="shadow"
+                  data-name="Shadow Groove"
+                  data-category="Bass"
+                  data-price="1049"
+                  data-image="https://images.unsplash.com/photo-1550985616-10810253b84d?auto=format&fit=crop&w=1400&q=80"
+                  data-gallery="https://images.unsplash.com/photo-1550985616-10810253b84d?auto=format&fit=crop&w=1400&q=80|images/bass.jpg|images/gui.jpg"
+                  data-description="A modern bass with tight response and serious stage presence. The Shadow Groove delivers the punch and definition every rhythm section needs."
+                  data-specs="Body: Ash|Neck: Maple|Pickups: Dual Jazz|Scale: 34 inch|Finish: Shadow Black"
+                  data-availability="In Stock">View Details</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <p class="card-category">Bass</p>
+                <p class="card-price">$1,049</p>
+              </div>
+              <h3 class="card-title">Shadow Groove</h3>
+              <p class="card-desc">Tight response and serious presence for the rhythm section.</p>
+              <button class="card-view-link" type="button">
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p class="no-results" id="no-results" aria-live="polite">No guitars match your search. Try a different filter or keyword.</p>
+      </div>
+    </section>
+    <!-- About -->
+    <section class="about section" id="about">
+      <div class="container about-inner">
+        <div class="about-media reveal">
+          <div class="about-media-main">
+            <img src="images/gandp.jpg" alt="Guitar and piano in a warm studio setting" loading="lazy" />
+          </div>
+          <div class="about-media-inset">
+            <img src="images/string.jpg" alt="Close-up of guitar strings" loading="lazy" />
+          </div>
+          <div class="about-experience">
+            <span class="about-experience-num">10<span class="accent">+</span></span>
+            <span class="about-experience-text">Years of<br>musical passion</span>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span>About ChordHaus</p>
+          <h2 class="section-title">More than instruments. <span class="accent">A way of life.</span></h2>
+          <p class="section-lead">
+            ChordHaus was born from a simple belief: the right guitar doesn't
+            just make music — it unlocks it. We curate instruments that inspire
+            players to create, perform, and feel every note.
+          </p>
+          <p class="about-text">
+            From the first chord to the final encore, we're here for the
+            moments that matter. Our collection brings together timeless
+            craftsmanship, beautiful design, and the kind of tone that stays
+            with you long after the song ends.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight">
+              <span class="highlight-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+              <div>
+                <strong>Curated Quality</strong>
+                <p>Every instrument is handpicked for tone and build.</p>
+              </div>
+            </div>
+            <div class="highlight">
+              <span class="highlight-icon"><i class="fa-solid fa-headphones-simple" aria-hidden="true"></i></span>
+              <div>
+                <strong>Player-First</strong>
+                <p>Guidance and support for beginners and pros alike.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section section-dark" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Get in Touch</p>
+          <h2 class="section-title">Let's find <span class="accent">your sound.</span></h2>
+          <p class="section-lead">
+            Have a question, need a recommendation, or just want to talk guitars?
+            We'd love to hear from you.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <span class="contact-detail-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+              <div>
+                <strong>Visit Us</strong>
+                <p>123 Music Lane, Sound City</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+              <div>
+                <strong>Email</strong>
+                <p>hello@chordhaus.com</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+              <div>
+                <strong>Call</strong>
+                <p>+1 (555) 234-5678</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://www.facebook.com" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.twitter.com" class="social-link" aria-label="X / Twitter" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com" class="social-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label class="field">
+                <span class="field-label">Your Name</span>
+                <input type="text" name="name" id="name" placeholder="John Doe" required autocomplete="name" />
+              </label>
+              <label class="field">
+                <span class="field-label">Email Address</span>
+                <input type="email" name="email" id="email" placeholder="you@example.com" required autocomplete="email" />
+              </label>
+            </div>
+            <label class="field">
+              <span class="field-label">Message</span>
+              <textarea name="message" id="message" rows="5" placeholder="Tell us what you're looking for..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            </button>
+            <p class="form-note" id="form-note" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand" aria-label="ChordHaus home">
+          <span class="brand-mark" aria-hidden="true">
+            <i class="fa-solid fa-guitar"></i>
+          </span>
+          <span class="brand-name">Chord<span class="accent">Haus</span></span>
+        </a>
+        <p class="footer-tagline">Feel the music. Play your passion.</p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.twitter.com" aria-label="X / Twitter" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Navigate</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#explore">Explore</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Collection</h4>
+        <ul class="footer-links">
+          <li><a href="#explore" data-footer-filter="acoustic">Acoustic</a></li>
+          <li><a href="#explore" data-footer-filter="electric">Electric</a></li>
+          <li><a href="#explore" data-footer-filter="classical">Classical</a></li>
+          <li><a href="#explore" data-footer-filter="bass">Bass</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact</h4>
+        <ul class="footer-links footer-contact">
+          <li>123 Music Lane, Sound City</li>
+          <li><a href="mailto:hello@chordhaus.com">hello@chordhaus.com</a></li>
+          <li><a href="tel:+15552345678">+1 (555) 234-5678</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 ChordHaus. All rights reserved.</p>
+            <p>&copy; 2026 ChordHaus by Rujika Deula. All rights reserved.</p>
+      <p class="footer-bottom-note">Crafted with passion for music.</p>
+    </div>
+  </footer>
+
+  <!-- Product Details Modal -->
+  <div class="modal" id="product-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" id="modal-close" aria-label="Close details">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <div class="modal-layout">
+        <div class="modal-gallery">
+          <div class="modal-main-image">
+            <img src="" alt="" id="modal-image" />
+          </div>
+          <div class="modal-thumbs" id="modal-thumbs"></div>
+        </div>
+
+        <div class="modal-info">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span id="modal-category">Guitar</span></p>
+          <h2 class="modal-title" id="modal-title">Guitar Name</h2>
+          <p class="modal-price" id="modal-price">$0</p>
+          <p class="modal-description" id="modal-description"></p>
+
+          <div class="modal-specs">
+            <h3 class="modal-subheading">Specifications</h3>
+            <ul class="spec-list" id="modal-specs"></ul>
+          </div>
+
+          <div class="modal-availability">
+            <span class="availability-dot"></span>
+            <span id="modal-availability">In Stock</span>
+          </div>
+
+          <div class="modal-actions">
+            <button class="btn btn-primary" id="modal-cart-btn">
+              <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+              <span>Add to Cart</span>
+            </button>
+            <a href="#contact" class="btn btn-outline" id="modal-enquire-btn">Enquire</a>
+          </div>
+          <p class="modal-cart-note" id="modal-cart-note" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="js/main.js"></script>
 </body>
-
 </html>
